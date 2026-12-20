@@ -18,7 +18,8 @@
                    "--card":  "#ffffff",
                    "--card-foreground":  "#2b2926",
                    "--input":  "#ffffff",
-                   "--ring":  "#b8532f"
+                   "--ring":  "#b8532f",
+                   "--tab-bar":  "#eef4f9"
                },
     "tokenColors":  [
                         {
