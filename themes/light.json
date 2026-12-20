@@ -6,7 +6,7 @@
                    "--foreground":  "#2b2926",
                    "--primary":  "#b8532f",
                    "--primary-foreground":  "#ffffff",
-                   "--sidebar":  "#f0eee6",
+                   "--sidebar": "#f0eee6",
                    "--sidebar-foreground":  "#3a3733",
                    "--border":  "#e4e1d7",
                    "--muted":  "#6b6862",
@@ -19,7 +19,7 @@
                    "--card-foreground":  "#2b2926",
                    "--input":  "#ffffff",
                    "--ring":  "#b8532f",
-                   "--tab-bar":  "#eef4f9"
+                   "--tab-bar": "#f3f3f3"
                },
     "tokenColors":  [
                         {
