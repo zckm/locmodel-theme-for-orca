@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#1e1a16",
+    "--foreground": "#e8e0d4",
+    "--primary": "#d4724e",
+    "--primary-foreground": "#1e1a16",
+    "--sidebar": "#2a2420",
+    "--sidebar-foreground": "#d4ccc0",
+    "--border": "#3d3530",
+    "--muted": "#938679",
+    "--muted-foreground": "#a89e92",
+    "--accent": "#2e2824",
+    "--accent-foreground": "#e8e0d4",
+    "--secondary": "#d4724e",
+    "--secondary-foreground": "#1e1a16",
+    "--card": "#262220",
+    "--card-foreground": "#e8e0d4",
+    "--input": "#262220",
+    "--ring": "#d4724e"
+  },
+  "tokenColors": [
+    {
+      "scope": "comment",
+      "settings": {
+        "foreground": "#8a7e72",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#d4724e"
+      }
+    },
+    {
+      "scope": "string",
+      "settings": {
+        "foreground": "#6a9a6c"
+      }
+    },
+    {
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#d4a44e"
+      }
+    },
+    {
+      "scope": "variable",
+      "settings": {
+        "foreground": "#e8e0d4"
+      }
+    },
+    {
+      "scope": "entity.name.function",
+      "settings": {
+        "foreground": "#c48a5c"
+      }
+    }
+  ]
+}

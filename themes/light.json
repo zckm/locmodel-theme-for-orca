@@ -1,0 +1,65 @@
+{
+    "schemaVersion":  1,
+    "base":  "light",
+    "tokens":  {
+                   "--background":  "#faf9f5",
+                   "--foreground":  "#2b2926",
+                   "--primary":  "#b8532f",
+                   "--primary-foreground":  "#ffffff",
+                   "--sidebar":  "#f0eee6",
+                   "--sidebar-foreground":  "#3a3733",
+                   "--border":  "#e4e1d7",
+                   "--muted":  "#6b6862",
+                   "--muted-foreground":  "#67645e",
+                   "--accent":  "#f0eee6",
+                   "--accent-foreground":  "#2b2926",
+                   "--secondary":  "#b8532f",
+                   "--secondary-foreground":  "#ffffff",
+                   "--card":  "#ffffff",
+                   "--card-foreground":  "#2b2926",
+                   "--input":  "#ffffff",
+                   "--ring":  "#b8532f"
+               },
+    "tokenColors":  [
+                        {
+                            "scope":  "comment",
+                            "settings":  {
+                                             "foreground":  "#8a7e72",
+                                             "fontStyle":  "italic"
+                                         }
+                        },
+                        {
+                            "scope":  [
+                                          "keyword",
+                                          "storage"
+                                      ],
+                            "settings":  {
+                                             "foreground":  "#c45a3c"
+                                         }
+                        },
+                        {
+                            "scope":  "string",
+                            "settings":  {
+                                             "foreground":  "#5a8a5c"
+                                         }
+                        },
+                        {
+                            "scope":  "constant.numeric",
+                            "settings":  {
+                                             "foreground":  "#c4943c"
+                                         }
+                        },
+                        {
+                            "scope":  "variable",
+                            "settings":  {
+                                             "foreground":  "#2c2420"
+                                         }
+                        },
+                        {
+                            "scope":  "entity.name.function",
+                            "settings":  {
+                                             "foreground":  "#8a5a3c"
+                                         }
+                        }
+                    ]
+}

@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "id": "locmodel-theme",
+  "name": "LocModel Theme",
+  "version": "0.1.0",
+  "description": "Warm cream and terracotta theme inspired by LocModel's interface.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "locmodel-theme-light",
+        "title": "LocModel Light",
+        "path": "themes/light.json"
+      },
+      {
+        "id": "locmodel-theme-dark",
+        "title": "LocModel Dark",
+        "path": "themes/dark.json"
+      }
+    ]
+  }
+}
