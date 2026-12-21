@@ -6,12 +6,12 @@
                    "--foreground":  "#2b2926",
                    "--primary":  "#b8532f",
                    "--primary-foreground":  "#ffffff",
-                   "--sidebar": "#f0eee6",
+                   "--sidebar":  "#f0eee6",
                    "--sidebar-foreground":  "#3a3733",
                    "--border":  "#e4e1d7",
                    "--muted":  "#6b6862",
                    "--muted-foreground":  "#67645e",
-                   "--accent":  "#f0eee6",
+                   "--accent": "#f0eee6",
                    "--accent-foreground":  "#2b2926",
                    "--secondary":  "#b8532f",
                    "--secondary-foreground":  "#ffffff",
@@ -19,7 +19,9 @@
                    "--card-foreground":  "#2b2926",
                    "--input":  "#ffffff",
                    "--ring":  "#b8532f",
-                   "--tab-bar": "#f3f3f3"
+                   "--tab-bar":  "#f3f3f3",
+                   "--sidebar-accent":  "#f3e2d3",
+                   "--worktree-sidebar-active":  "#f3e2d3"
                },
     "tokenColors":  [
                         {
