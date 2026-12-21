@@ -20,7 +20,7 @@
                    "--input":  "#ffffff",
                    "--ring":  "#b8532f",
                    "--tab-bar":  "#f3f3f3",
-                   "--sidebar-accent":  "#f3e2d3",
+                   "--sidebar-accent": "#e8e6de",
                    "--worktree-sidebar-active":  "#f3e2d3"
                },
     "tokenColors":  [
